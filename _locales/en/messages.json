@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Disposable Temp Email"
+  },
+  "extensionDesc": {
+    "message": "Generate instant disposable email addresses. Anonymous, private, zero-trace."
+  },
+  "heroTitle": {
+    "message": "Temp Email"
+  },
+  "heroSubtitle": {
+    "message": "Instant · Anonymous · Zero-trace"
+  },
+  "domainLabel": {
+    "message": "Domain"
+  },
+  "expiresLabel": {
+    "message": "Expires in"
+  },
+  "generateBtn": {
+    "message": "Generate Email"
+  },
+  "signinHint": {
+    "message": "Sign in for custom domains"
+  },
+  "copyTitle": {
+    "message": "Copy to clipboard"
+  },
+  "checking": {
+    "message": "Checking..."
+  },
+  "noEmails": {
+    "message": "No emails yet"
+  },
+  "newEmail": {
+    "message": "new email"
+  },
+  "newEmails": {
+    "message": "new emails"
+  },
+  "emailAllRead": {
+    "message": "email (all read)"
+  },
+  "emailsAllRead": {
+    "message": "emails (all read)"
+  },
+  "newEmailBtn": {
+    "message": "New Email"
+  },
+  "deleteBtn": {
+    "message": "Delete"
+  },
+  "backBtn": {
+    "message": "Back"
+  },
+  "quickNotes": {
+    "message": "Quick Notes"
+  },
+  "notesPlaceholder": {
+    "message": "Type your notes here..."
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "privacyNote": {
+    "message": "Saved locally · Never sent anywhere"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "accountLabel": {
+    "message": "Account"
+  },
+  "apiKeyLabel": {
+    "message": "API Key"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Paste your API key"
+  },
+  "getApiKey": {
+    "message": "Get API key"
+  },
+  "notConnected": {
+    "message": "Not connected"
+  },
+  "keySaved": {
+    "message": "Key saved"
+  },
+  "preferencesLabel": {
+    "message": "Preferences"
+  },
+  "autoCopyLabel": {
+    "message": "Auto-copy on generate"
+  },
+  "badgeLabel": {
+    "message": "Badge notifications"
+  },
+  "aboutLabel": {
+    "message": "About"
+  },
+  "confirmNewTitle": {
+    "message": "Generate new email?"
+  },
+  "confirmNewDesc": {
+    "message": "Your current email and all messages will be permanently deleted."
+  },
+  "confirmDeleteTitle": {
+    "message": "Delete this email?"
+  },
+  "confirmDeleteDesc": {
+    "message": "This email address and all messages will be permanently deleted."
+  },
+  "cancelBtn": {
+    "message": "Cancel"
+  },
+  "confirmBtn": {
+    "message": "Confirm"
+  },
+  "toastCreatedCopied": {
+    "message": "Email created & copied!"
+  },
+  "toastCreated": {
+    "message": "Email created!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "New email created & copied!"
+  },
+  "toastNewCreated": {
+    "message": "New email created!"
+  },
+  "toastNetworkError": {
+    "message": "Network error. Try again."
+  },
+  "toastCopied": {
+    "message": "Copied to clipboard!"
+  },
+  "toastDeleted": {
+    "message": "Email deleted"
+  },
+  "toastExpired": {
+    "message": "Email expired"
+  },
+  "toastCreateFailed": {
+    "message": "Failed to create email"
+  },
+  "toastDeleteFailed": {
+    "message": "Failed to delete"
+  },
+  "openInbox": {
+    "message": "Open Inbox"
+  },
+  "notesBtn": {
+    "message": "Notes"
+  },
+  "settingsBtn": {
+    "message": "Settings"
+  },
+  "showHide": {
+    "message": "Show/hide"
+  }
+}

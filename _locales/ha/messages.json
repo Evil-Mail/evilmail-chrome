@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Imel na Ɗan Lokaci"
+  },
+  "extensionDesc": {
+    "message": "Ƙirƙiri adiresoshin imel na ɗan lokaci nan take. Ba a san ku ba, sirri, ba tabo."
+  },
+  "heroTitle": {
+    "message": "Imel na Wucin Gadi"
+  },
+  "heroSubtitle": {
+    "message": "Nan take · Ba a san ku ba · Ba tabo"
+  },
+  "domainLabel": {
+    "message": "Yanki"
+  },
+  "expiresLabel": {
+    "message": "Ƙarewa a cikin"
+  },
+  "generateBtn": {
+    "message": "Ƙirƙiri Imel"
+  },
+  "signinHint": {
+    "message": "Shiga don yankuna na musamman"
+  },
+  "copyTitle": {
+    "message": "Kwafa zuwa allo"
+  },
+  "checking": {
+    "message": "Ana duba..."
+  },
+  "noEmails": {
+    "message": "Babu imel tukuna"
+  },
+  "newEmail": {
+    "message": "sabon imel"
+  },
+  "newEmails": {
+    "message": "sababbin imel"
+  },
+  "emailAllRead": {
+    "message": "imel (duk an karanta)"
+  },
+  "emailsAllRead": {
+    "message": "imel (duk an karanta)"
+  },
+  "newEmailBtn": {
+    "message": "Sabon Imel"
+  },
+  "deleteBtn": {
+    "message": "Goge"
+  },
+  "backBtn": {
+    "message": "Baya"
+  },
+  "quickNotes": {
+    "message": "Bayanan Gaggawa"
+  },
+  "notesPlaceholder": {
+    "message": "Rubuta bayananka a nan..."
+  },
+  "saved": {
+    "message": "An adana"
+  },
+  "privacyNote": {
+    "message": "An adana a gida · Ba a aika ko'ina ba"
+  },
+  "settingsTitle": {
+    "message": "Saituna"
+  },
+  "accountLabel": {
+    "message": "Asusu"
+  },
+  "apiKeyLabel": {
+    "message": "Maɓallin API"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Manna maɓallin API ɗinka"
+  },
+  "getApiKey": {
+    "message": "Sami maɓallin API"
+  },
+  "notConnected": {
+    "message": "Ba a haɗa ba"
+  },
+  "keySaved": {
+    "message": "An adana maɓalli"
+  },
+  "preferencesLabel": {
+    "message": "Zaɓuɓɓuka"
+  },
+  "autoCopyLabel": {
+    "message": "Kwafa kai-tsaye lokacin ƙirƙira"
+  },
+  "badgeLabel": {
+    "message": "Sanarwar alama"
+  },
+  "aboutLabel": {
+    "message": "Game da"
+  },
+  "confirmNewTitle": {
+    "message": "Ƙirƙiri sabon imel?"
+  },
+  "confirmNewDesc": {
+    "message": "Imel ɗin yanzu da duk saƙonnin za a goge su har abada."
+  },
+  "confirmDeleteTitle": {
+    "message": "Goge wannan imel?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Wannan adireshin imel da duk saƙonnin za a goge su har abada."
+  },
+  "cancelBtn": {
+    "message": "Soke"
+  },
+  "confirmBtn": {
+    "message": "Tabbatar"
+  },
+  "toastCreatedCopied": {
+    "message": "An ƙirƙiri imel kuma an kwafa!"
+  },
+  "toastCreated": {
+    "message": "An ƙirƙiri imel!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "An ƙirƙiri sabon imel kuma an kwafa!"
+  },
+  "toastNewCreated": {
+    "message": "An ƙirƙiri sabon imel!"
+  },
+  "toastNetworkError": {
+    "message": "Kuskuren hanyar sadarwa. Sake gwadawa."
+  },
+  "toastCopied": {
+    "message": "An kwafa zuwa allo!"
+  },
+  "toastDeleted": {
+    "message": "An goge imel"
+  },
+  "toastExpired": {
+    "message": "Imel ya ƙare"
+  },
+  "toastCreateFailed": {
+    "message": "Ba a iya ƙirƙirar ba"
+  },
+  "toastDeleteFailed": {
+    "message": "Ba a iya gogewa ba"
+  },
+  "openInbox": {
+    "message": "Buɗe Akwatin Saƙo"
+  },
+  "notesBtn": {
+    "message": "Bayanai"
+  },
+  "settingsBtn": {
+    "message": "Saituna"
+  },
+  "showHide": {
+    "message": "Nuna/ɓoye"
+  }
+}

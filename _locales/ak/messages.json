@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Email a Wɔde Bɛyɛ Adwuma Prempren"
+  },
+  "extensionDesc": {
+    "message": "Yɛ email address a wɔde bɛyɛ adwuma prempren. Kokoamsɛm, wɔnhu wo, nsɛso biara nni hɔ."
+  },
+  "heroTitle": {
+    "message": "Email Prempren"
+  },
+  "heroSubtitle": {
+    "message": "Ntɛm · Kokoamsɛm · Nsɛso biara"
+  },
+  "domainLabel": {
+    "message": "Domain"
+  },
+  "expiresLabel": {
+    "message": "Ɛbɛba awieɛ"
+  },
+  "generateBtn": {
+    "message": "Yɛ Email"
+  },
+  "signinHint": {
+    "message": "Hyɛ mu ma domains a ɛyɛ wo dea"
+  },
+  "copyTitle": {
+    "message": "Fa to kɔpibɔɔd so"
+  },
+  "checking": {
+    "message": "Rehwehwɛ..."
+  },
+  "noEmails": {
+    "message": "Email biara nni hɔ"
+  },
+  "newEmail": {
+    "message": "email foforɔ"
+  },
+  "newEmails": {
+    "message": "emails foforɔ"
+  },
+  "emailAllRead": {
+    "message": "email (wɔakenkan nyinaa)"
+  },
+  "emailsAllRead": {
+    "message": "emails (wɔakenkan nyinaa)"
+  },
+  "newEmailBtn": {
+    "message": "Email Foforɔ"
+  },
+  "deleteBtn": {
+    "message": "Popa"
+  },
+  "backBtn": {
+    "message": "San"
+  },
+  "quickNotes": {
+    "message": "Nsɛm Tiawa"
+  },
+  "notesPlaceholder": {
+    "message": "Kyerɛw wo nsɛm wɔ ha..."
+  },
+  "saved": {
+    "message": "Wɔakora"
+  },
+  "privacyNote": {
+    "message": "Wɔakora ha · Wɔmfa nkɔ baabiara"
+  },
+  "settingsTitle": {
+    "message": "Nhyehyɛeɛ"
+  },
+  "accountLabel": {
+    "message": "Account"
+  },
+  "apiKeyLabel": {
+    "message": "API Safoa"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Fa wo API safoa bɛhyɛ"
+  },
+  "getApiKey": {
+    "message": "Nya API safoa"
+  },
+  "notConnected": {
+    "message": "Wɔnhyɛ mu"
+  },
+  "keySaved": {
+    "message": "Wɔakora safoa"
+  },
+  "preferencesLabel": {
+    "message": "Nneɛma a Wopɛ"
+  },
+  "autoCopyLabel": {
+    "message": "Fa kɔpi sɛ woreyɛ"
+  },
+  "badgeLabel": {
+    "message": "Badge amanneɛbɔ"
+  },
+  "aboutLabel": {
+    "message": "Ɛfa ho"
+  },
+  "confirmNewTitle": {
+    "message": "Yɛ email foforɔ?"
+  },
+  "confirmNewDesc": {
+    "message": "Wo email a ɛwɔ hɔ seesei ne nkrataa nyinaa bɛyera daa daa."
+  },
+  "confirmDeleteTitle": {
+    "message": "Popa saa email yi?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Saa email address yi ne nkrataa nyinaa bɛyera daa daa."
+  },
+  "cancelBtn": {
+    "message": "Twa mu"
+  },
+  "confirmBtn": {
+    "message": "Di mu dua"
+  },
+  "toastCreatedCopied": {
+    "message": "Wɔayɛ email na wɔafa kɔpi!"
+  },
+  "toastCreated": {
+    "message": "Wɔayɛ email!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Wɔayɛ email foforɔ na wɔafa kɔpi!"
+  },
+  "toastNewCreated": {
+    "message": "Wɔayɛ email foforɔ!"
+  },
+  "toastNetworkError": {
+    "message": "Network mfomsoɔ. Bɔ mmɔden bio."
+  },
+  "toastCopied": {
+    "message": "Wɔafa kɔpi!"
+  },
+  "toastDeleted": {
+    "message": "Wɔapopa email"
+  },
+  "toastExpired": {
+    "message": "Email no bɛre aba awieɛ"
+  },
+  "toastCreateFailed": {
+    "message": "Wɔantumi anyɛ"
+  },
+  "toastDeleteFailed": {
+    "message": "Wɔantumi ampopa"
+  },
+  "openInbox": {
+    "message": "Bue Inbox"
+  },
+  "notesBtn": {
+    "message": "Nsɛm"
+  },
+  "settingsBtn": {
+    "message": "Nhyehyɛeɛ"
+  },
+  "showHide": {
+    "message": "Kyerɛ/sie"
+  }
+}

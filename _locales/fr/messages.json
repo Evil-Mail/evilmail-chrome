@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Email Temporaire Jetable"
+  },
+  "extensionDesc": {
+    "message": "Créez instantanément des adresses email jetables. Anonyme, privé, sans trace."
+  },
+  "heroTitle": {
+    "message": "Email Temporaire"
+  },
+  "heroSubtitle": {
+    "message": "Instantané · Anonyme · Sans trace"
+  },
+  "domainLabel": {
+    "message": "Domaine"
+  },
+  "expiresLabel": {
+    "message": "Expire dans"
+  },
+  "generateBtn": {
+    "message": "Générer un Email"
+  },
+  "signinHint": {
+    "message": "Connectez-vous pour les domaines personnalisés"
+  },
+  "copyTitle": {
+    "message": "Copier dans le presse-papiers"
+  },
+  "checking": {
+    "message": "Vérification..."
+  },
+  "noEmails": {
+    "message": "Aucun email pour le moment"
+  },
+  "newEmail": {
+    "message": "nouvel email"
+  },
+  "newEmails": {
+    "message": "nouveaux emails"
+  },
+  "emailAllRead": {
+    "message": "email (tout lu)"
+  },
+  "emailsAllRead": {
+    "message": "emails (tout lu)"
+  },
+  "newEmailBtn": {
+    "message": "Nouvel Email"
+  },
+  "deleteBtn": {
+    "message": "Supprimer"
+  },
+  "backBtn": {
+    "message": "Retour"
+  },
+  "quickNotes": {
+    "message": "Notes Rapides"
+  },
+  "notesPlaceholder": {
+    "message": "Tapez vos notes ici..."
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "privacyNote": {
+    "message": "Enregistré localement · Jamais envoyé nulle part"
+  },
+  "settingsTitle": {
+    "message": "Paramètres"
+  },
+  "accountLabel": {
+    "message": "Compte"
+  },
+  "apiKeyLabel": {
+    "message": "Clé API"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Collez votre clé API"
+  },
+  "getApiKey": {
+    "message": "Obtenir une clé API"
+  },
+  "notConnected": {
+    "message": "Non connecté"
+  },
+  "keySaved": {
+    "message": "Clé enregistrée"
+  },
+  "preferencesLabel": {
+    "message": "Préférences"
+  },
+  "autoCopyLabel": {
+    "message": "Auto-copie à la création"
+  },
+  "badgeLabel": {
+    "message": "Notifications de badge"
+  },
+  "aboutLabel": {
+    "message": "À propos"
+  },
+  "confirmNewTitle": {
+    "message": "Générer un nouvel email ?"
+  },
+  "confirmNewDesc": {
+    "message": "Votre email actuel et tous les messages seront supprimés définitivement."
+  },
+  "confirmDeleteTitle": {
+    "message": "Supprimer cet email ?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Cette adresse email et tous les messages seront supprimés définitivement."
+  },
+  "cancelBtn": {
+    "message": "Annuler"
+  },
+  "confirmBtn": {
+    "message": "Confirmer"
+  },
+  "toastCreatedCopied": {
+    "message": "Email créé et copié !"
+  },
+  "toastCreated": {
+    "message": "Email créé !"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Nouvel email créé et copié !"
+  },
+  "toastNewCreated": {
+    "message": "Nouvel email créé !"
+  },
+  "toastNetworkError": {
+    "message": "Erreur réseau. Réessayez."
+  },
+  "toastCopied": {
+    "message": "Copié dans le presse-papiers !"
+  },
+  "toastDeleted": {
+    "message": "Email supprimé"
+  },
+  "toastExpired": {
+    "message": "Email expiré"
+  },
+  "toastCreateFailed": {
+    "message": "Échec de la création"
+  },
+  "toastDeleteFailed": {
+    "message": "Échec de la suppression"
+  },
+  "openInbox": {
+    "message": "Ouvrir la Boîte"
+  },
+  "notesBtn": {
+    "message": "Notes"
+  },
+  "settingsBtn": {
+    "message": "Paramètres"
+  },
+  "showHide": {
+    "message": "Afficher/masquer"
+  }
+}

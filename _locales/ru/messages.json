@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Одноразовая Временная Почта"
+  },
+  "extensionDesc": {
+    "message": "Мгновенно создавайте одноразовые email-адреса. Анонимно, приватно, без следов."
+  },
+  "heroTitle": {
+    "message": "Временная Почта"
+  },
+  "heroSubtitle": {
+    "message": "Мгновенно · Анонимно · Без следов"
+  },
+  "domainLabel": {
+    "message": "Домен"
+  },
+  "expiresLabel": {
+    "message": "Срок действия"
+  },
+  "generateBtn": {
+    "message": "Создать Почту"
+  },
+  "signinHint": {
+    "message": "Войдите для пользовательских доменов"
+  },
+  "copyTitle": {
+    "message": "Копировать в буфер"
+  },
+  "checking": {
+    "message": "Проверка..."
+  },
+  "noEmails": {
+    "message": "Писем пока нет"
+  },
+  "newEmail": {
+    "message": "новое письмо"
+  },
+  "newEmails": {
+    "message": "новых писем"
+  },
+  "emailAllRead": {
+    "message": "письмо (все прочитано)"
+  },
+  "emailsAllRead": {
+    "message": "писем (все прочитано)"
+  },
+  "newEmailBtn": {
+    "message": "Новая Почта"
+  },
+  "deleteBtn": {
+    "message": "Удалить"
+  },
+  "backBtn": {
+    "message": "Назад"
+  },
+  "quickNotes": {
+    "message": "Быстрые Заметки"
+  },
+  "notesPlaceholder": {
+    "message": "Введите заметки здесь..."
+  },
+  "saved": {
+    "message": "Сохранено"
+  },
+  "privacyNote": {
+    "message": "Сохранено локально · Никуда не отправляется"
+  },
+  "settingsTitle": {
+    "message": "Настройки"
+  },
+  "accountLabel": {
+    "message": "Аккаунт"
+  },
+  "apiKeyLabel": {
+    "message": "API Ключ"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Вставьте API ключ"
+  },
+  "getApiKey": {
+    "message": "Получить API ключ"
+  },
+  "notConnected": {
+    "message": "Не подключен"
+  },
+  "keySaved": {
+    "message": "Ключ сохранён"
+  },
+  "preferencesLabel": {
+    "message": "Предпочтения"
+  },
+  "autoCopyLabel": {
+    "message": "Авто-копирование при создании"
+  },
+  "badgeLabel": {
+    "message": "Уведомления значком"
+  },
+  "aboutLabel": {
+    "message": "О расширении"
+  },
+  "confirmNewTitle": {
+    "message": "Создать новую почту?"
+  },
+  "confirmNewDesc": {
+    "message": "Текущий адрес и все сообщения будут удалены навсегда."
+  },
+  "confirmDeleteTitle": {
+    "message": "Удалить эту почту?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Адрес электронной почты и все сообщения будут удалены навсегда."
+  },
+  "cancelBtn": {
+    "message": "Отмена"
+  },
+  "confirmBtn": {
+    "message": "Подтвердить"
+  },
+  "toastCreatedCopied": {
+    "message": "Почта создана и скопирована!"
+  },
+  "toastCreated": {
+    "message": "Почта создана!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Новая почта создана и скопирована!"
+  },
+  "toastNewCreated": {
+    "message": "Новая почта создана!"
+  },
+  "toastNetworkError": {
+    "message": "Ошибка сети. Попробуйте снова."
+  },
+  "toastCopied": {
+    "message": "Скопировано в буфер!"
+  },
+  "toastDeleted": {
+    "message": "Почта удалена"
+  },
+  "toastExpired": {
+    "message": "Срок почты истёк"
+  },
+  "toastCreateFailed": {
+    "message": "Не удалось создать почту"
+  },
+  "toastDeleteFailed": {
+    "message": "Не удалось удалить"
+  },
+  "openInbox": {
+    "message": "Открыть Почту"
+  },
+  "notesBtn": {
+    "message": "Заметки"
+  },
+  "settingsBtn": {
+    "message": "Настройки"
+  },
+  "showHide": {
+    "message": "Показать/скрыть"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Wegwerf-Temporäre E-Mail"
+  },
+  "extensionDesc": {
+    "message": "Erstellen Sie sofort Wegwerf-E-Mail-Adressen. Anonym, privat, spurlos."
+  },
+  "heroTitle": {
+    "message": "Wegwerf-E-Mail"
+  },
+  "heroSubtitle": {
+    "message": "Sofort · Anonym · Spurlos"
+  },
+  "domainLabel": {
+    "message": "Domain"
+  },
+  "expiresLabel": {
+    "message": "Läuft ab in"
+  },
+  "generateBtn": {
+    "message": "E-Mail Erstellen"
+  },
+  "signinHint": {
+    "message": "Anmelden für eigene Domains"
+  },
+  "copyTitle": {
+    "message": "In Zwischenablage kopieren"
+  },
+  "checking": {
+    "message": "Wird geprüft..."
+  },
+  "noEmails": {
+    "message": "Noch keine E-Mails"
+  },
+  "newEmail": {
+    "message": "neue E-Mail"
+  },
+  "newEmails": {
+    "message": "neue E-Mails"
+  },
+  "emailAllRead": {
+    "message": "E-Mail (alle gelesen)"
+  },
+  "emailsAllRead": {
+    "message": "E-Mails (alle gelesen)"
+  },
+  "newEmailBtn": {
+    "message": "Neue E-Mail"
+  },
+  "deleteBtn": {
+    "message": "Löschen"
+  },
+  "backBtn": {
+    "message": "Zurück"
+  },
+  "quickNotes": {
+    "message": "Schnelle Notizen"
+  },
+  "notesPlaceholder": {
+    "message": "Notizen hier eingeben..."
+  },
+  "saved": {
+    "message": "Gespeichert"
+  },
+  "privacyNote": {
+    "message": "Lokal gespeichert · Wird nirgendwo gesendet"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "accountLabel": {
+    "message": "Konto"
+  },
+  "apiKeyLabel": {
+    "message": "API-Schlüssel"
+  },
+  "apiKeyPlaceholder": {
+    "message": "API-Schlüssel einfügen"
+  },
+  "getApiKey": {
+    "message": "API-Schlüssel holen"
+  },
+  "notConnected": {
+    "message": "Nicht verbunden"
+  },
+  "keySaved": {
+    "message": "Schlüssel gespeichert"
+  },
+  "preferencesLabel": {
+    "message": "Einstellungen"
+  },
+  "autoCopyLabel": {
+    "message": "Automatisch kopieren beim Erstellen"
+  },
+  "badgeLabel": {
+    "message": "Badge-Benachrichtigungen"
+  },
+  "aboutLabel": {
+    "message": "Über"
+  },
+  "confirmNewTitle": {
+    "message": "Neue E-Mail erstellen?"
+  },
+  "confirmNewDesc": {
+    "message": "Ihre aktuelle E-Mail und alle Nachrichten werden dauerhaft gelöscht."
+  },
+  "confirmDeleteTitle": {
+    "message": "Diese E-Mail löschen?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Diese E-Mail-Adresse und alle Nachrichten werden dauerhaft gelöscht."
+  },
+  "cancelBtn": {
+    "message": "Abbrechen"
+  },
+  "confirmBtn": {
+    "message": "Bestätigen"
+  },
+  "toastCreatedCopied": {
+    "message": "E-Mail erstellt und kopiert!"
+  },
+  "toastCreated": {
+    "message": "E-Mail erstellt!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Neue E-Mail erstellt und kopiert!"
+  },
+  "toastNewCreated": {
+    "message": "Neue E-Mail erstellt!"
+  },
+  "toastNetworkError": {
+    "message": "Netzwerkfehler. Erneut versuchen."
+  },
+  "toastCopied": {
+    "message": "In Zwischenablage kopiert!"
+  },
+  "toastDeleted": {
+    "message": "E-Mail gelöscht"
+  },
+  "toastExpired": {
+    "message": "E-Mail abgelaufen"
+  },
+  "toastCreateFailed": {
+    "message": "Erstellung fehlgeschlagen"
+  },
+  "toastDeleteFailed": {
+    "message": "Löschen fehlgeschlagen"
+  },
+  "openInbox": {
+    "message": "Posteingang Öffnen"
+  },
+  "notesBtn": {
+    "message": "Notizen"
+  },
+  "settingsBtn": {
+    "message": "Einstellungen"
+  },
+  "showHide": {
+    "message": "Anzeigen/ausblenden"
+  }
+}

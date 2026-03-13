@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - ایمیل موقت یکبار مصرف"
+  },
+  "extensionDesc": {
+    "message": "فوری آدرس‌های ایمیل یکبار مصرف بسازید. ناشناس، خصوصی، بدون ردپا."
+  },
+  "heroTitle": {
+    "message": "ایمیل موقت"
+  },
+  "heroSubtitle": {
+    "message": "فوری · ناشناس · بدون ردپا"
+  },
+  "domainLabel": {
+    "message": "دامنه"
+  },
+  "expiresLabel": {
+    "message": "مدت اعتبار"
+  },
+  "generateBtn": {
+    "message": "ساخت ایمیل"
+  },
+  "signinHint": {
+    "message": "برای دامنه‌های سفارشی وارد شوید"
+  },
+  "copyTitle": {
+    "message": "کپی به کلیپ‌بورد"
+  },
+  "checking": {
+    "message": "بررسی..."
+  },
+  "noEmails": {
+    "message": "هنوز ایمیلی نیست"
+  },
+  "newEmail": {
+    "message": "ایمیل جدید"
+  },
+  "newEmails": {
+    "message": "ایمیل جدید"
+  },
+  "emailAllRead": {
+    "message": "ایمیل (همه خوانده شده)"
+  },
+  "emailsAllRead": {
+    "message": "ایمیل (همه خوانده شده)"
+  },
+  "newEmailBtn": {
+    "message": "ایمیل جدید"
+  },
+  "deleteBtn": {
+    "message": "حذف"
+  },
+  "backBtn": {
+    "message": "بازگشت"
+  },
+  "quickNotes": {
+    "message": "یادداشت‌های سریع"
+  },
+  "notesPlaceholder": {
+    "message": "یادداشت‌های خود را اینجا بنویسید..."
+  },
+  "saved": {
+    "message": "ذخیره شد"
+  },
+  "privacyNote": {
+    "message": "به صورت محلی ذخیره می‌شود · هرگز ارسال نمی‌شود"
+  },
+  "settingsTitle": {
+    "message": "تنظیمات"
+  },
+  "accountLabel": {
+    "message": "حساب کاربری"
+  },
+  "apiKeyLabel": {
+    "message": "کلید API"
+  },
+  "apiKeyPlaceholder": {
+    "message": "کلید API خود را وارد کنید"
+  },
+  "getApiKey": {
+    "message": "دریافت کلید API"
+  },
+  "notConnected": {
+    "message": "متصل نیست"
+  },
+  "keySaved": {
+    "message": "کلید ذخیره شد"
+  },
+  "preferencesLabel": {
+    "message": "ترجیحات"
+  },
+  "autoCopyLabel": {
+    "message": "کپی خودکار هنگام ساخت"
+  },
+  "badgeLabel": {
+    "message": "اعلان‌های نشان"
+  },
+  "aboutLabel": {
+    "message": "درباره"
+  },
+  "confirmNewTitle": {
+    "message": "ایمیل جدید ساخته شود؟"
+  },
+  "confirmNewDesc": {
+    "message": "ایمیل فعلی و تمام پیام‌ها برای همیشه حذف خواهند شد."
+  },
+  "confirmDeleteTitle": {
+    "message": "این ایمیل حذف شود؟"
+  },
+  "confirmDeleteDesc": {
+    "message": "این آدرس ایمیل و تمام پیام‌ها برای همیشه حذف خواهند شد."
+  },
+  "cancelBtn": {
+    "message": "لغو"
+  },
+  "confirmBtn": {
+    "message": "تأیید"
+  },
+  "toastCreatedCopied": {
+    "message": "ایمیل ساخته و کپی شد!"
+  },
+  "toastCreated": {
+    "message": "ایمیل ساخته شد!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "ایمیل جدید ساخته و کپی شد!"
+  },
+  "toastNewCreated": {
+    "message": "ایمیل جدید ساخته شد!"
+  },
+  "toastNetworkError": {
+    "message": "خطای شبکه. دوباره امتحان کنید."
+  },
+  "toastCopied": {
+    "message": "در کلیپ‌بورد کپی شد!"
+  },
+  "toastDeleted": {
+    "message": "ایمیل حذف شد"
+  },
+  "toastExpired": {
+    "message": "ایمیل منقضی شد"
+  },
+  "toastCreateFailed": {
+    "message": "ایمیل ساخته نشد"
+  },
+  "toastDeleteFailed": {
+    "message": "حذف نشد"
+  },
+  "openInbox": {
+    "message": "باز کردن صندوق"
+  },
+  "notesBtn": {
+    "message": "یادداشت‌ها"
+  },
+  "settingsBtn": {
+    "message": "تنظیمات"
+  },
+  "showHide": {
+    "message": "نمایش/پنهان"
+  }
+}

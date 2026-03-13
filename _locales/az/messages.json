@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Birdəfəlik Müvəqqəti E-poçt"
+  },
+  "extensionDesc": {
+    "message": "Dərhal birdəfəlik e-poçt ünvanları yaradın. Anonim, gizli, izsiz."
+  },
+  "heroTitle": {
+    "message": "Müvəqqəti E-poçt"
+  },
+  "heroSubtitle": {
+    "message": "Dərhal · Anonim · İzsiz"
+  },
+  "domainLabel": {
+    "message": "Domen"
+  },
+  "expiresLabel": {
+    "message": "Müddəti"
+  },
+  "generateBtn": {
+    "message": "E-poçt Yarat"
+  },
+  "signinHint": {
+    "message": "Xüsusi domenlər üçün daxil olun"
+  },
+  "copyTitle": {
+    "message": "Buferə kopyala"
+  },
+  "checking": {
+    "message": "Yoxlanılır..."
+  },
+  "noEmails": {
+    "message": "Hələ e-poçt yoxdur"
+  },
+  "newEmail": {
+    "message": "yeni e-poçt"
+  },
+  "newEmails": {
+    "message": "yeni e-poçt"
+  },
+  "emailAllRead": {
+    "message": "e-poçt (hamısı oxunub)"
+  },
+  "emailsAllRead": {
+    "message": "e-poçt (hamısı oxunub)"
+  },
+  "newEmailBtn": {
+    "message": "Yeni E-poçt"
+  },
+  "deleteBtn": {
+    "message": "Sil"
+  },
+  "backBtn": {
+    "message": "Geri"
+  },
+  "quickNotes": {
+    "message": "Sürətli Qeydlər"
+  },
+  "notesPlaceholder": {
+    "message": "Qeydlərinizi bura yazın..."
+  },
+  "saved": {
+    "message": "Saxlanıldı"
+  },
+  "privacyNote": {
+    "message": "Yerli olaraq saxlanır · Heç yerə göndərilmir"
+  },
+  "settingsTitle": {
+    "message": "Parametrlər"
+  },
+  "accountLabel": {
+    "message": "Hesab"
+  },
+  "apiKeyLabel": {
+    "message": "API Açarı"
+  },
+  "apiKeyPlaceholder": {
+    "message": "API açarınızı yapışdırın"
+  },
+  "getApiKey": {
+    "message": "API açarı al"
+  },
+  "notConnected": {
+    "message": "Bağlı deyil"
+  },
+  "keySaved": {
+    "message": "Açar saxlanıldı"
+  },
+  "preferencesLabel": {
+    "message": "Üstünlüklər"
+  },
+  "autoCopyLabel": {
+    "message": "Yaradarkən avtomatik kopyala"
+  },
+  "badgeLabel": {
+    "message": "Nişan bildirişləri"
+  },
+  "aboutLabel": {
+    "message": "Haqqında"
+  },
+  "confirmNewTitle": {
+    "message": "Yeni e-poçt yaradılsın?"
+  },
+  "confirmNewDesc": {
+    "message": "Mövcud e-poçtunuz və bütün mesajlar həmişəlik silinəcək."
+  },
+  "confirmDeleteTitle": {
+    "message": "Bu e-poçt silinsin?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Bu e-poçt ünvanı və bütün mesajlar həmişəlik silinəcək."
+  },
+  "cancelBtn": {
+    "message": "Ləğv et"
+  },
+  "confirmBtn": {
+    "message": "Təsdiq et"
+  },
+  "toastCreatedCopied": {
+    "message": "E-poçt yaradıldı və kopyalandı!"
+  },
+  "toastCreated": {
+    "message": "E-poçt yaradıldı!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Yeni e-poçt yaradıldı və kopyalandı!"
+  },
+  "toastNewCreated": {
+    "message": "Yeni e-poçt yaradıldı!"
+  },
+  "toastNetworkError": {
+    "message": "Şəbəkə xətası. Yenidən cəhd edin."
+  },
+  "toastCopied": {
+    "message": "Buferə kopyalandı!"
+  },
+  "toastDeleted": {
+    "message": "E-poçt silindi"
+  },
+  "toastExpired": {
+    "message": "E-poçt müddəti bitdi"
+  },
+  "toastCreateFailed": {
+    "message": "E-poçt yaradıla bilmədi"
+  },
+  "toastDeleteFailed": {
+    "message": "Silinə bilmədi"
+  },
+  "openInbox": {
+    "message": "Gələn Qutusunu Aç"
+  },
+  "notesBtn": {
+    "message": "Qeydlər"
+  },
+  "settingsBtn": {
+    "message": "Parametrlər"
+  },
+  "showHide": {
+    "message": "Göstər/gizlə"
+  }
+}

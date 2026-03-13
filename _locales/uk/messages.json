@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Одноразова Тимчасова Пошта"
+  },
+  "extensionDesc": {
+    "message": "Миттєво створюйте одноразові email-адреси. Анонімно, приватно, без слідів."
+  },
+  "heroTitle": {
+    "message": "Тимчасова Пошта"
+  },
+  "heroSubtitle": {
+    "message": "Миттєво · Анонімно · Без слідів"
+  },
+  "domainLabel": {
+    "message": "Домен"
+  },
+  "expiresLabel": {
+    "message": "Термін дії"
+  },
+  "generateBtn": {
+    "message": "Створити Пошту"
+  },
+  "signinHint": {
+    "message": "Увійдіть для власних доменів"
+  },
+  "copyTitle": {
+    "message": "Копіювати в буфер"
+  },
+  "checking": {
+    "message": "Перевірка..."
+  },
+  "noEmails": {
+    "message": "Листів поки немає"
+  },
+  "newEmail": {
+    "message": "новий лист"
+  },
+  "newEmails": {
+    "message": "нових листів"
+  },
+  "emailAllRead": {
+    "message": "лист (усі прочитано)"
+  },
+  "emailsAllRead": {
+    "message": "листів (усі прочитано)"
+  },
+  "newEmailBtn": {
+    "message": "Нова Пошта"
+  },
+  "deleteBtn": {
+    "message": "Видалити"
+  },
+  "backBtn": {
+    "message": "Назад"
+  },
+  "quickNotes": {
+    "message": "Швидкі Нотатки"
+  },
+  "notesPlaceholder": {
+    "message": "Введіть нотатки тут..."
+  },
+  "saved": {
+    "message": "Збережено"
+  },
+  "privacyNote": {
+    "message": "Збережено локально · Нікуди не надсилається"
+  },
+  "settingsTitle": {
+    "message": "Налаштування"
+  },
+  "accountLabel": {
+    "message": "Обліковий запис"
+  },
+  "apiKeyLabel": {
+    "message": "API Ключ"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Вставте API ключ"
+  },
+  "getApiKey": {
+    "message": "Отримати API ключ"
+  },
+  "notConnected": {
+    "message": "Не підключено"
+  },
+  "keySaved": {
+    "message": "Ключ збережено"
+  },
+  "preferencesLabel": {
+    "message": "Вподобання"
+  },
+  "autoCopyLabel": {
+    "message": "Авто-копіювання при створенні"
+  },
+  "badgeLabel": {
+    "message": "Сповіщення значком"
+  },
+  "aboutLabel": {
+    "message": "Про розширення"
+  },
+  "confirmNewTitle": {
+    "message": "Створити нову пошту?"
+  },
+  "confirmNewDesc": {
+    "message": "Поточна адреса та всі повідомлення будуть видалені назавжди."
+  },
+  "confirmDeleteTitle": {
+    "message": "Видалити цю пошту?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Ця email-адреса та всі повідомлення будуть видалені назавжди."
+  },
+  "cancelBtn": {
+    "message": "Скасувати"
+  },
+  "confirmBtn": {
+    "message": "Підтвердити"
+  },
+  "toastCreatedCopied": {
+    "message": "Пошту створено та скопійовано!"
+  },
+  "toastCreated": {
+    "message": "Пошту створено!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Нову пошту створено та скопійовано!"
+  },
+  "toastNewCreated": {
+    "message": "Нову пошту створено!"
+  },
+  "toastNetworkError": {
+    "message": "Помилка мережі. Спробуйте знову."
+  },
+  "toastCopied": {
+    "message": "Скопійовано в буфер!"
+  },
+  "toastDeleted": {
+    "message": "Пошту видалено"
+  },
+  "toastExpired": {
+    "message": "Термін пошти закінчився"
+  },
+  "toastCreateFailed": {
+    "message": "Не вдалося створити пошту"
+  },
+  "toastDeleteFailed": {
+    "message": "Не вдалося видалити"
+  },
+  "openInbox": {
+    "message": "Відкрити Пошту"
+  },
+  "notesBtn": {
+    "message": "Нотатки"
+  },
+  "settingsBtn": {
+    "message": "Налаштування"
+  },
+  "showHide": {
+    "message": "Показати/сховати"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Jednorazowy Tymczasowy E-mail"
+  },
+  "extensionDesc": {
+    "message": "Generuj natychmiastowe jednorazowe adresy e-mail. Anonimowo, prywatnie, bez śladów."
+  },
+  "heroTitle": {
+    "message": "Tymczasowy E-mail"
+  },
+  "heroSubtitle": {
+    "message": "Natychmiast · Anonimowo · Bez śladów"
+  },
+  "domainLabel": {
+    "message": "Domena"
+  },
+  "expiresLabel": {
+    "message": "Wygasa za"
+  },
+  "generateBtn": {
+    "message": "Utwórz E-mail"
+  },
+  "signinHint": {
+    "message": "Zaloguj się dla własnych domen"
+  },
+  "copyTitle": {
+    "message": "Kopiuj do schowka"
+  },
+  "checking": {
+    "message": "Sprawdzanie..."
+  },
+  "noEmails": {
+    "message": "Brak wiadomości"
+  },
+  "newEmail": {
+    "message": "nowa wiadomość"
+  },
+  "newEmails": {
+    "message": "nowych wiadomości"
+  },
+  "emailAllRead": {
+    "message": "wiadomość (przeczytana)"
+  },
+  "emailsAllRead": {
+    "message": "wiadomości (przeczytane)"
+  },
+  "newEmailBtn": {
+    "message": "Nowy E-mail"
+  },
+  "deleteBtn": {
+    "message": "Usuń"
+  },
+  "backBtn": {
+    "message": "Wstecz"
+  },
+  "quickNotes": {
+    "message": "Szybkie Notatki"
+  },
+  "notesPlaceholder": {
+    "message": "Wpisz notatki tutaj..."
+  },
+  "saved": {
+    "message": "Zapisano"
+  },
+  "privacyNote": {
+    "message": "Zapisano lokalnie · Nigdzie nie wysyłane"
+  },
+  "settingsTitle": {
+    "message": "Ustawienia"
+  },
+  "accountLabel": {
+    "message": "Konto"
+  },
+  "apiKeyLabel": {
+    "message": "Klucz API"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Wklej klucz API"
+  },
+  "getApiKey": {
+    "message": "Pobierz klucz API"
+  },
+  "notConnected": {
+    "message": "Nie połączono"
+  },
+  "keySaved": {
+    "message": "Klucz zapisany"
+  },
+  "preferencesLabel": {
+    "message": "Preferencje"
+  },
+  "autoCopyLabel": {
+    "message": "Auto-kopiowanie przy tworzeniu"
+  },
+  "badgeLabel": {
+    "message": "Powiadomienia odznaki"
+  },
+  "aboutLabel": {
+    "message": "O rozszerzeniu"
+  },
+  "confirmNewTitle": {
+    "message": "Utworzyć nowy e-mail?"
+  },
+  "confirmNewDesc": {
+    "message": "Bieżący adres i wszystkie wiadomości zostaną trwale usunięte."
+  },
+  "confirmDeleteTitle": {
+    "message": "Usunąć ten e-mail?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Ten adres e-mail i wszystkie wiadomości zostaną trwale usunięte."
+  },
+  "cancelBtn": {
+    "message": "Anuluj"
+  },
+  "confirmBtn": {
+    "message": "Potwierdź"
+  },
+  "toastCreatedCopied": {
+    "message": "E-mail utworzony i skopiowany!"
+  },
+  "toastCreated": {
+    "message": "E-mail utworzony!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Nowy e-mail utworzony i skopiowany!"
+  },
+  "toastNewCreated": {
+    "message": "Nowy e-mail utworzony!"
+  },
+  "toastNetworkError": {
+    "message": "Błąd sieci. Spróbuj ponownie."
+  },
+  "toastCopied": {
+    "message": "Skopiowano do schowka!"
+  },
+  "toastDeleted": {
+    "message": "E-mail usunięty"
+  },
+  "toastExpired": {
+    "message": "E-mail wygasł"
+  },
+  "toastCreateFailed": {
+    "message": "Nie udało się utworzyć"
+  },
+  "toastDeleteFailed": {
+    "message": "Nie udało się usunąć"
+  },
+  "openInbox": {
+    "message": "Otwórz Skrzynkę"
+  },
+  "notesBtn": {
+    "message": "Notatki"
+  },
+  "settingsBtn": {
+    "message": "Ustawienia"
+  },
+  "showHide": {
+    "message": "Pokaż/ukryj"
+  }
+}

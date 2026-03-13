@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Disposable Pansamantalang Email"
+  },
+  "extensionDesc": {
+    "message": "Gumawa ng agarang disposable na email address. Anonymous, pribado, walang bakas."
+  },
+  "heroTitle": {
+    "message": "Pansamantalang Email"
+  },
+  "heroSubtitle": {
+    "message": "Agaran · Anonymous · Walang bakas"
+  },
+  "domainLabel": {
+    "message": "Domain"
+  },
+  "expiresLabel": {
+    "message": "Mag-e-expire sa"
+  },
+  "generateBtn": {
+    "message": "Gumawa ng Email"
+  },
+  "signinHint": {
+    "message": "Mag-sign in para sa custom domains"
+  },
+  "copyTitle": {
+    "message": "Kopyahin sa clipboard"
+  },
+  "checking": {
+    "message": "Sinusuri..."
+  },
+  "noEmails": {
+    "message": "Wala pang email"
+  },
+  "newEmail": {
+    "message": "bagong email"
+  },
+  "newEmails": {
+    "message": "bagong emails"
+  },
+  "emailAllRead": {
+    "message": "email (nabasa na lahat)"
+  },
+  "emailsAllRead": {
+    "message": "emails (nabasa na lahat)"
+  },
+  "newEmailBtn": {
+    "message": "Bagong Email"
+  },
+  "deleteBtn": {
+    "message": "Burahin"
+  },
+  "backBtn": {
+    "message": "Bumalik"
+  },
+  "quickNotes": {
+    "message": "Mabilis na Tala"
+  },
+  "notesPlaceholder": {
+    "message": "I-type ang iyong mga tala dito..."
+  },
+  "saved": {
+    "message": "Na-save"
+  },
+  "privacyNote": {
+    "message": "Naka-save sa lokal · Hindi ipinapadala kahit saan"
+  },
+  "settingsTitle": {
+    "message": "Mga Setting"
+  },
+  "accountLabel": {
+    "message": "Account"
+  },
+  "apiKeyLabel": {
+    "message": "API Key"
+  },
+  "apiKeyPlaceholder": {
+    "message": "I-paste ang iyong API key"
+  },
+  "getApiKey": {
+    "message": "Kumuha ng API key"
+  },
+  "notConnected": {
+    "message": "Hindi konektado"
+  },
+  "keySaved": {
+    "message": "Na-save ang key"
+  },
+  "preferencesLabel": {
+    "message": "Mga Kagustuhan"
+  },
+  "autoCopyLabel": {
+    "message": "Auto-copy pagkagawa"
+  },
+  "badgeLabel": {
+    "message": "Mga notification sa badge"
+  },
+  "aboutLabel": {
+    "message": "Tungkol sa"
+  },
+  "confirmNewTitle": {
+    "message": "Gumawa ng bagong email?"
+  },
+  "confirmNewDesc": {
+    "message": "Ang kasalukuyang email at lahat ng mensahe ay permanenteng mabubura."
+  },
+  "confirmDeleteTitle": {
+    "message": "Burahin ang email na ito?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Ang email address at lahat ng mensahe ay permanenteng mabubura."
+  },
+  "cancelBtn": {
+    "message": "Kanselahin"
+  },
+  "confirmBtn": {
+    "message": "Kumpirmahin"
+  },
+  "toastCreatedCopied": {
+    "message": "Email nagawa at nakopya!"
+  },
+  "toastCreated": {
+    "message": "Email nagawa!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Bagong email nagawa at nakopya!"
+  },
+  "toastNewCreated": {
+    "message": "Bagong email nagawa!"
+  },
+  "toastNetworkError": {
+    "message": "Network error. Subukan ulit."
+  },
+  "toastCopied": {
+    "message": "Nakopya sa clipboard!"
+  },
+  "toastDeleted": {
+    "message": "Email nabura"
+  },
+  "toastExpired": {
+    "message": "Email nag-expire na"
+  },
+  "toastCreateFailed": {
+    "message": "Hindi nagawa ang email"
+  },
+  "toastDeleteFailed": {
+    "message": "Hindi nabura"
+  },
+  "openInbox": {
+    "message": "Buksan ang Inbox"
+  },
+  "notesBtn": {
+    "message": "Mga Tala"
+  },
+  "settingsBtn": {
+    "message": "Mga Setting"
+  },
+  "showHide": {
+    "message": "Ipakita/itago"
+  }
+}

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>EvilMail</title>
+</head>
+<body>
+  <div class="popup">
+
+    <!-- ── Header ── -->
+    <header class="header">
+      <div class="header-left">
+        <img src="logo.png" alt="EvilMail" class="logo-img logo-light">
+        <img src="logo-dark.png" alt="EvilMail" class="logo-img logo-dark">
+      </div>
+      <div class="header-right">
+        <!-- Home -->
+        <button id="btn-home" class="header-btn" data-i18n-title="homeBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </button>
+        <!-- Theme Toggle -->
+        <button id="btn-theme" class="theme-btn" data-i18n-title="themeToggle">
+          <svg id="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="icon-moon" class="hidden" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <!-- Language Selector -->
+        <div class="lang-wrap" id="lang-wrap">
+          <button id="btn-lang" class="header-btn" data-i18n-title="language">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </button>
+          <div id="lang-menu" class="lang-menu hidden"></div>
+        </div>
+        <button id="btn-notes" class="header-btn" data-i18n-title="notesBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </button>
+        <button id="btn-settings" class="header-btn" data-i18n-title="settingsBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Toast (flow-based — pushes content down) -->
+    <div id="toast" class="toast"></div>
+
+    <!-- ── Main Content ── -->
+    <main class="content">
+
+      <!-- Loading -->
+      <div id="view-loading" class="view">
+        <div class="skeleton-card">
+          <div class="skeleton-line w70"></div>
+          <div class="skeleton-line w50"></div>
+          <div class="skeleton-line w80"></div>
+        </div>
+      </div>
+
+      <!-- Generator -->
+      <div id="view-generator" class="view hidden">
+        <div class="hero-section">
+          <div class="hero-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h2 class="hero-title" data-i18n="heroTitle">Temp Email</h2>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">Instant · Anonymous · Zero-trace</p>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" data-i18n="domainLabel">Domain</label>
+          <button id="domain-trigger-1" class="domain-trigger">
+            <span class="dt-text"><span class="dt-at">@</span><span class="dt-domain"></span></span>
+            <svg class="dt-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" data-i18n="expiresLabel">Expires in</label>
+          <div class="ttl-pills" id="ttl-pills">
+            <button class="pill" data-ttl="10">10m</button>
+            <button class="pill" data-ttl="30">30m</button>
+            <button class="pill active" data-ttl="60">1h</button>
+            <button class="pill" data-ttl="360">6h</button>
+            <button class="pill" data-ttl="1440">24h</button>
+          </div>
+        </div>
+
+        <button id="btn-generate" class="btn-primary">
+          <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span class="btn-text" data-i18n="generateBtn">Generate Email</span>
+          <div class="btn-spinner hidden"><div class="spinner"></div></div>
+        </button>
+
+        <div class="signin-hint">
+          <a id="link-signin" href="#">
+            <span data-i18n="signinHint">Sign in for custom domains</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Active Email -->
+      <div id="view-active" class="view hidden">
+        <div class="email-card">
+          <div class="email-row">
+            <span id="email-text" class="email-address"></span>
+            <button id="btn-copy" class="copy-btn" data-i18n-title="copyTitle">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+              <svg class="icon-check hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+          </div>
+          <div class="timer-bar-wrapper"><div id="timer-bar" class="timer-bar"></div></div>
+          <div class="timer-info">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span id="timer-text">--:--</span>
+          </div>
+        </div>
+
+        <button id="btn-inbox" class="inbox-card">
+          <div class="inbox-left">
+            <span class="inbox-dot" id="inbox-dot"></span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg>
+            <span id="inbox-count-text" data-i18n="checking">Checking...</span>
+          </div>
+          <svg class="inbox-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+
+        <div class="active-controls">
+          <label class="form-label" data-i18n="newEmailSettings">New email settings</label>
+          <div class="ttl-pills small" id="ttl-pills-2">
+            <button class="pill" data-ttl="10">10m</button>
+            <button class="pill" data-ttl="30">30m</button>
+            <button class="pill active" data-ttl="60">1h</button>
+            <button class="pill" data-ttl="360">6h</button>
+            <button class="pill" data-ttl="1440">24h</button>
+          </div>
+          <button id="domain-trigger-2" class="domain-trigger small">
+            <span class="dt-text"><span class="dt-at">@</span><span class="dt-domain"></span></span>
+            <svg class="dt-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+
+        <div class="action-buttons">
+          <button id="btn-new" class="btn-secondary">
+            <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+            <span class="btn-text" data-i18n="newEmailBtn">New Email</span>
+            <div class="btn-spinner hidden"><div class="spinner dark"></div></div>
+          </button>
+          <button id="btn-delete" class="btn-danger">
+            <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+            <span class="btn-text" data-i18n="deleteBtn">Delete</span>
+            <div class="btn-spinner hidden"><div class="spinner dark sm"></div></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Notes -->
+      <div id="view-notes" class="view hidden">
+        <div class="view-header">
+          <button id="btn-notes-back" class="back-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            <span data-i18n="backBtn">Back</span>
+          </button>
+          <h3 data-i18n="quickNotes">Quick Notes</h3>
+        </div>
+        <textarea id="notes-textarea" data-i18n-placeholder="notesPlaceholder" placeholder="Type your notes here..." maxlength="2000"></textarea>
+        <div class="notes-meta">
+          <span id="notes-count">0 / 2000</span>
+          <span id="notes-saved" class="saved-tag hidden" data-i18n="saved">Saved</span>
+        </div>
+        <p class="privacy-hint">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          <span data-i18n="privacyNote">Saved locally · Never sent anywhere</span>
+        </p>
+      </div>
+
+      <!-- Domain Picker (inline view) -->
+      <div id="view-domains" class="view hidden">
+        <div class="view-header">
+          <button id="btn-domains-back" class="back-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            <span data-i18n="backBtn">Back</span>
+          </button>
+          <h3 data-i18n="selectDomain">Select Domain</h3>
+        </div>
+        <div class="picker-search-wrap">
+          <svg class="picker-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="picker-search" class="picker-search" type="text" data-i18n-placeholder="searchDomains" placeholder="Search domains..." autocomplete="off">
+        </div>
+        <div id="picker-list" class="picker-list"></div>
+      </div>
+
+      <!-- Settings -->
+      <div id="view-settings" class="view hidden">
+        <div class="view-header">
+          <button id="btn-settings-back" class="back-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            <span data-i18n="backBtn">Back</span>
+          </button>
+          <h3 data-i18n="settingsTitle">Settings</h3>
+        </div>
+        <div class="settings-section">
+          <h4 class="settings-label" data-i18n="accountLabel">Account</h4>
+          <div class="settings-card">
+            <div class="setting-row">
+              <label for="api-key" data-i18n="apiKeyLabel">API Key</label>
+              <div class="api-key-row">
+                <input type="password" id="api-key" data-i18n-placeholder="apiKeyPlaceholder" placeholder="Paste your API key" autocomplete="off">
+                <button id="btn-toggle-key" class="toggle-key" data-i18n-title="showHide">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+              <div class="api-key-hint">
+                <span id="api-key-status" class="status-dot disconnected"></span>
+                <span id="api-key-status-text">Not connected</span>
+                <span class="spacer">|</span>
+                <a id="link-apikey" href="https://evilmail.pro/en/dashboard" target="_blank" rel="noopener" data-i18n="getApiKey">Get API key</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="settings-section">
+          <h4 class="settings-label" data-i18n="preferencesLabel">Preferences</h4>
+          <div class="settings-card">
+            <div class="setting-row toggle-row">
+              <span data-i18n="autoCopyLabel">Auto-copy on generate</span>
+              <label class="toggle"><input type="checkbox" id="pref-autocopy"><span class="toggle-slider"></span></label>
+            </div>
+            <div class="setting-divider"></div>
+            <div class="setting-row toggle-row">
+              <span data-i18n="badgeLabel">Badge notifications</span>
+              <label class="toggle"><input type="checkbox" id="pref-badge" checked><span class="toggle-slider"></span></label>
+            </div>
+            <div class="setting-divider"></div>
+            <div class="setting-row toggle-row">
+              <span data-i18n="soundLabel">Sound & desktop notifications</span>
+              <label class="toggle"><input type="checkbox" id="pref-sound" checked><span class="toggle-slider"></span></label>
+            </div>
+          </div>
+        </div>
+        <div class="settings-section">
+          <h4 class="settings-label" data-i18n="aboutLabel">About</h4>
+          <div class="settings-card">
+            <div class="about-info"><span>EvilMail Extension</span><span class="version" id="ext-version"></span></div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Confirm Modal -->
+    <div id="confirm-modal" class="modal-overlay hidden">
+      <div class="modal-card">
+        <h3 id="confirm-title"></h3>
+        <p id="confirm-desc"></p>
+        <div class="modal-actions">
+          <button id="confirm-cancel" class="btn-modal-cancel" data-i18n="cancelBtn">Cancel</button>
+          <button id="confirm-ok" class="btn-modal-confirm" data-i18n="confirmBtn">Confirm</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <a href="https://evilmail.pro" target="_blank" rel="noopener">evilmail.pro</a>
+      <span class="footer-version" id="ext-version-footer"></span>
+    </footer>
+
+  </div>
+  <audio id="notify-sound" src="sounds/notify.mp3" preload="auto"></audio>
+  <script src="locales.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

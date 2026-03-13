@@ -1,0 +1,161 @@
+{
+  "extensionName": {
+    "message": "EvilMail - Tek Kullanımlık Geçici E-posta"
+  },
+  "extensionDesc": {
+    "message": "Anında tek kullanımlık e-posta adresleri oluşturun. Anonim, gizli, izsiz."
+  },
+  "heroTitle": {
+    "message": "Geçici E-posta"
+  },
+  "heroSubtitle": {
+    "message": "Anında · Anonim · İzsiz"
+  },
+  "domainLabel": {
+    "message": "Domain"
+  },
+  "expiresLabel": {
+    "message": "Süre"
+  },
+  "generateBtn": {
+    "message": "E-posta Oluştur"
+  },
+  "signinHint": {
+    "message": "Özel domainler için giriş yapın"
+  },
+  "copyTitle": {
+    "message": "Panoya kopyala"
+  },
+  "checking": {
+    "message": "Kontrol ediliyor..."
+  },
+  "noEmails": {
+    "message": "Henüz e-posta yok"
+  },
+  "newEmail": {
+    "message": "yeni e-posta"
+  },
+  "newEmails": {
+    "message": "yeni e-posta"
+  },
+  "emailAllRead": {
+    "message": "e-posta (tümü okundu)"
+  },
+  "emailsAllRead": {
+    "message": "e-posta (tümü okundu)"
+  },
+  "newEmailBtn": {
+    "message": "Yeni E-posta"
+  },
+  "deleteBtn": {
+    "message": "Sil"
+  },
+  "backBtn": {
+    "message": "Geri"
+  },
+  "quickNotes": {
+    "message": "Hızlı Notlar"
+  },
+  "notesPlaceholder": {
+    "message": "Notlarınızı buraya yazın..."
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  },
+  "privacyNote": {
+    "message": "Yerel olarak kaydedilir · Hiçbir yere gönderilmez"
+  },
+  "settingsTitle": {
+    "message": "Ayarlar"
+  },
+  "accountLabel": {
+    "message": "Hesap"
+  },
+  "apiKeyLabel": {
+    "message": "API Anahtarı"
+  },
+  "apiKeyPlaceholder": {
+    "message": "API anahtarınızı yapıştırın"
+  },
+  "getApiKey": {
+    "message": "API anahtarı al"
+  },
+  "notConnected": {
+    "message": "Bağlı değil"
+  },
+  "keySaved": {
+    "message": "Anahtar kaydedildi"
+  },
+  "preferencesLabel": {
+    "message": "Tercihler"
+  },
+  "autoCopyLabel": {
+    "message": "Oluştururken otomatik kopyala"
+  },
+  "badgeLabel": {
+    "message": "Rozet bildirimleri"
+  },
+  "aboutLabel": {
+    "message": "Hakkında"
+  },
+  "confirmNewTitle": {
+    "message": "Yeni e-posta oluşturulsun mu?"
+  },
+  "confirmNewDesc": {
+    "message": "Mevcut e-postanız ve tüm mesajlarınız kalıcı olarak silinecektir."
+  },
+  "confirmDeleteTitle": {
+    "message": "Bu e-posta silinsin mi?"
+  },
+  "confirmDeleteDesc": {
+    "message": "Bu e-posta adresi ve tüm mesajlar kalıcı olarak silinecektir."
+  },
+  "cancelBtn": {
+    "message": "İptal"
+  },
+  "confirmBtn": {
+    "message": "Onayla"
+  },
+  "toastCreatedCopied": {
+    "message": "E-posta oluşturuldu ve kopyalandı!"
+  },
+  "toastCreated": {
+    "message": "E-posta oluşturuldu!"
+  },
+  "toastNewCreatedCopied": {
+    "message": "Yeni e-posta oluşturuldu ve kopyalandı!"
+  },
+  "toastNewCreated": {
+    "message": "Yeni e-posta oluşturuldu!"
+  },
+  "toastNetworkError": {
+    "message": "Ağ hatası. Tekrar deneyin."
+  },
+  "toastCopied": {
+    "message": "Panoya kopyalandı!"
+  },
+  "toastDeleted": {
+    "message": "E-posta silindi"
+  },
+  "toastExpired": {
+    "message": "E-posta süresi doldu"
+  },
+  "toastCreateFailed": {
+    "message": "E-posta oluşturulamadı"
+  },
+  "toastDeleteFailed": {
+    "message": "Silinemedi"
+  },
+  "openInbox": {
+    "message": "Gelen Kutusunu Aç"
+  },
+  "notesBtn": {
+    "message": "Notlar"
+  },
+  "settingsBtn": {
+    "message": "Ayarlar"
+  },
+  "showHide": {
+    "message": "Göster/gizle"
+  }
+}
